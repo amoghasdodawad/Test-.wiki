@@ -17,5 +17,5 @@
 |15|Should the bot hold its orientation till a new gesture is signalled?|Yes|Function|
 |16|Should the bullets be fired continuously?|TBD|Function|
 
-`//<--I want to add about sturdiness, the industry it targets etc.-->`
+`<--I want to add about sturdiness, the industry it targets etc.-->`
 
