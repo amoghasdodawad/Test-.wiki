@@ -22,9 +22,28 @@
 # Objectives
 * The bot should be a gaming bot designed from gaming industry.
 * It should sense the gesture and fire the bullets in a particular direction.
-* Its bullets should be of harmless material and should be travelling at a safe velocity.
+* Its bullets should be travelling at a safe velocity.
 * The bot should be portable.
 * The bot should be aesthetically pleasing.
 * The bot should be sturdy.
+# Problem definition 1.1 
+*
+# Constraints
+* Age restriction : People below this age cannot/should not use this bot.
+* It will detect hand gestures using gyroscope inputs.
+* Bot will use only wireless mode of communication to communicate with the controller.
+* The bot has the dimensions L x B x H cubic units.
+* The bot will use x-volt DC power supply.
+* The bot has a budget of THIS_MUCH rupees.
+# Problem definition 1.2 :
+*
+# Functions 
+* The bot should be able to change its orientation as the response to the appropriate input signal.
+* The bot should hold its previous orientation till the new gesture is signalled.
+* The bot should be able to aim and shoot at a moving target.
+* The bot should be able to detect invalid gestures.
+* The bullets should be fired continuously.
+# Final problem definition :
+
 
 
