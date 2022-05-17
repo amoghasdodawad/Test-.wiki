@@ -29,7 +29,7 @@
 # Problem definition 1.1 
 *
 # Constraints
-* Age restriction : People below this age cannot/should not use this bot.
+* Age restriction : People below THIS_AGE cannot/should not use this bot.
 * It will detect hand gestures using gyroscope inputs.
 * Bot will use only wireless mode of communication to communicate with the controller.
 * The bot has the dimensions L x B x H cubic units.
