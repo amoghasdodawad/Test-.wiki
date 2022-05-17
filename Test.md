@@ -1,7 +1,6 @@
 |Sl. No.|Questions|Answers|Objectives/Constraints/Functions|
 |-|-|-|-|
 |1|What does the bot do?|It senses gestures and fires bullets in a particular direction|Objective|
-
 |2|What is the material of the bullet?|Any material that is harmless|Objective|
 |3|What is the escape velocity of bullet?| Any velocity below which it does not harm humans|Objective|
 |4|Should the bot be aesthetically pleasing?|Yes|Objective|
