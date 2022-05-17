@@ -19,3 +19,12 @@
 
 `<--I want to add about sturdiness, the industry it targets etc.-->`
 
+# Objectives
+* The bot should be a gaming bot designed from gaming industry.
+* It should sense the gesture and fire the bullets in a particular direction.
+* Its bullets should be of harmless material and should be travelling at a safe velocity.
+* The bot should be portable.
+* The bot should be aesthetically pleasing.
+* The bot should be sturdy.
+
+
