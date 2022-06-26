@@ -2,7 +2,7 @@
 |-|-|-|
 |1|Foam sheet|2|
 |2|Acrylic sheet|2|
-|3|Arduino mega|1|
+|3|Arduino mega 2560|1|
 |4|Breadboard|1|
 |5|Servo motor|1|
 |6|Bluetooth module|1|
