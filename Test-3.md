@@ -1,0 +1,2 @@
+|Sl. No.|Component|Quantity|
+|-|-|-|
