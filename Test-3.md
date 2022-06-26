@@ -8,4 +8,6 @@
 |6|Bluetooth module|1|
 |7|Jumper wires|100|
 |8|Nuts and bolts|50|
-|9|||
+|9|Washers|50|
+|10|Power adapter 5V|1|
+|11|USB A to B cable|1|
